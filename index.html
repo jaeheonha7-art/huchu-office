@@ -526,21 +526,21 @@ h1{
         <span class="chip c">📺 채널 <b>3</b></span>
         <span class="chip g">🍀 로또 <b>6조합</b></span>
         <span class="chip">⏰ 루틴 <b>4</b></span>
-        <span class="chip">🎯 추천 공고 <b>14건</b></span>
+        <span class="chip">🎯 추천 공고 <b>18건</b></span>
       </div>
       <div class="prio">
         <p class="pl">오늘의 우선순위</p>
         <a class="pi" href="#jobs">
           <span class="pi-dot" style="--c:#ff6b7a"></span>
-          <span class="pi-b">에이에스이코리아 반도체 오퍼레이터</span>
-          <span class="pi-m">파주 · 중견 · 12/3 마감</span>
-          <span class="pi-t">D-2</span>
+          <span class="pi-b">효성중공업 창원공장 기능직</span>
+          <span class="pi-m">경남 창원 · 대기업 · 오늘 23:59 마감</span>
+          <span class="pi-t">오늘</span>
         </a>
         <a class="pi" href="#jobs">
           <span class="pi-dot" style="--c:#41dcf0"></span>
-          <span class="pi-b">대상마리비온 배양설비 운영</span>
-          <span class="pi-m">서울 마곡 · 대상그룹 · 12/6 마감</span>
-          <span class="pi-t">D-5</span>
+          <span class="pi-b">SFA반도체 후공정 OP/QC</span>
+          <span class="pi-m">천안 · 연봉 4,300만 · 12/3 18:00 마감</span>
+          <span class="pi-t">D-2</span>
         </a>
         <a class="pi" href="#lotto">
           <span class="pi-dot" style="--c:#46d69a"></span>
@@ -606,9 +606,9 @@ h1{
     </button>
     <button class="stat" data-goto="jobs" style="--ac:#ff6b7a">
       <span class="si" aria-hidden="true">💼</span>
-      <div class="v">14<small>건</small></div>
+      <div class="v">18<small>건</small></div>
       <div class="k">지금 지원 가능</div>
-      <div class="s">중견기업 이상 생산·설비 공고</div>
+      <div class="s">디멘드 접수 중 · 중견기업 이상</div>
       <span class="arw" aria-hidden="true">→</span>
     </button>
     <button class="stat" data-goto="lotto" style="--ac:#46d69a">
@@ -724,11 +724,11 @@ h1{
   <!-- ============ JOBS ============ -->
   <section class="block" id="jobs" data-section="jobs">
     <div class="block-head">
-      <h2><span class="ico" aria-hidden="true">💼</span>바로 지원 가능한 추천 공고</h2>
-      <span class="meta"><b id="jobCount">14</b>건 · 12/01 확인</span>
+      <h2><span class="ico" aria-hidden="true">💼</span>디멘드에서 바로 접수 중인 공고</h2>
+      <span class="meta"><b id="jobCount">18</b>건 · 12/01 디멘드 확인</span>
     </div>
     <div class="joblist" id="jobList"></div>
-    <p class="jobs-note">※ <b style="color:#bdeffa">중견기업·대기업·외국계</b>이면서 <b style="color:#bdeffa">고졸·초대졸(학력무관 포함) 지원 가능한 생산·오퍼레이터·설비 공고</b>만 골랐어요. 승강기 공고와 중소기업 공고는 뺐습니다. 오늘(2026-12-01) 잡코리아에서 하나씩 열어 접수 중인 것만 실었고, 마감일은 기업 사정으로 앞당겨질 수 있어요.</p>
+    <p class="jobs-note">※ 출처는 <b style="color:#bdeffa">디멘드(dmand.co.kr)</b> — 오늘(2026-12-01) 기준 <b style="color:#bdeffa">접수 중인 공고</b> 가운데 <b style="color:#bdeffa">고졸·초대졸(학력무관 포함) 지원 가능한 중견기업·대기업 생산·오퍼레이터·설비·공무 공고</b>만 골랐어요. 승강기 공고와 중소기업 공고는 뺐습니다. 18건 모두 상세 페이지를 하나씩 열어 마감일·근무지·고용형태·교대·급여를 확인했고, 마감일은 기업 사정으로 앞당겨질 수 있어요.</p>
 
     <div class="sub-head">
       <h3>📌 진행 중인 전형</h3>
@@ -890,7 +890,8 @@ h1{
 
 <!-- ============================================================
      대시보드 데이터 (여기만 고치면 화면에 자동 반영됩니다)
-     - jobs: 바로 지원 가능한 추천 공고 목록 (위에서부터 순서대로 표시)
+     - source: 공고 출처 (디멘드 dmand.co.kr)
+     - jobs: 디멘드에서 접수 중인 추천 공고 목록 (마감 임박 순으로 표시)
        company(회사) / tag(한 줄 라벨) / tagGold(라벨 강조) / title(공고명)
        location(근무지) / form(고용형태·교대) / pay(급여) / due(마감일 YYYY-MM-DD)
        dueLabel(마감 표시 문구) / match(경력 매칭 포인트) / url(공고 주소)
@@ -899,184 +900,229 @@ h1{
 <script type="application/json" id="officeData">
 {
   "updated": "2026-12-01",
+  "source": "디멘드(dmand.co.kr)",
   "jobs": [
     {
-      "company": "에이에스이코리아㈜",
-      "tag": "중견기업 · 반도체",
+      "company": "효성중공업",
+      "tag": "대기업 · 창원공장",
       "tagGold": true,
-      "title": "[ASE KOREA] 반도체 생산직 오퍼레이터 (신입)",
-      "location": "경기 파주시 문발동 76",
-      "form": "정규직 · 오퍼레이터 신입 (보건관리자·배관실 동시 채용)",
-      "pay": "회사 내규 (직무별 상이)",
+      "title": "창원공장 기능직 채용 (생산·품질·보전)",
+      "location": "경남 창원시 (효성중공업 창원공장)",
+      "form": "계약형태 원본 공고 참조 · 생산/품질/보전 3개 직무",
+      "pay": "기본급+수당+평가급+장기근속 포상 · 기숙사·자녀학자금",
+      "due": "2026-12-01",
+      "dueLabel": "오늘(12/01) 23:59 마감",
+      "match": "창원 대기업 생산기술, 경력무관·고졸 이상 — 전기·기계 관련 전공·자격 보유자 우대, 서류→인적성→면접",
+      "url": "https://www.dmand.co.kr/jd/detail/228500"
+    },
+    {
+      "company": "삼아알미늄",
+      "tag": "중견기업 · 알루미늄",
+      "tagGold": true,
+      "title": "생산직 신입사원 모집 (정규직)",
+      "location": "경기 평택시 (삼아알미늄)",
+      "form": "정규직 · 포장·가공 생산",
+      "pay": "연봉 3,800만~4,800만원",
+      "due": "2026-12-01",
+      "dueLabel": "오늘(12/01) 23:59 마감",
+      "match": "중견 알루미늄 압연 생산직, 고졸 이상 신입 — 연봉 3,800만원부터, 포장·가공 라인",
+      "url": "https://www.dmand.co.kr/jd/detail/227467"
+    },
+    {
+      "company": "동성케미컬",
+      "tag": "중견기업 · 화학(부산)",
+      "title": "PU기술1팀 (원재료 운반·샘플제품 관리 보조)",
+      "location": "부산 사하구 신산로 99",
+      "form": "계약직 · 조업 보조 (신입)",
+      "pay": "월급 260만원 (주 40시간)",
+      "due": "2026-12-01",
+      "dueLabel": "오늘(12/01) 23:59 마감",
+      "match": "부산 사하 중견 화학 조업 보조, 신입 — 원재료 운반·샘플 관리, 월 260만원",
+      "url": "https://www.dmand.co.kr/jd/detail/228456"
+    },
+    {
+      "company": "경신전선",
+      "tag": "중견기업 · 전선 3교대",
+      "tagGold": true,
+      "title": "26년도 하반기 기능직 보전반 (전기·기계 공무)",
+      "location": "천안사업장 OJT 약 9개월 후 충남 서산 신규사업장 배치",
+      "form": "정규직 · 3교대",
+      "pay": "면접 후 결정",
+      "due": "2026-12-02",
+      "dueLabel": "12/02(수) 23:59 마감",
+      "match": "전기·기계 보전 기능직, 경력무관 — 설비·전기 정비 경력이나 자격이 있으면 바로 쓸 수 있는 공무 자리",
+      "url": "https://www.dmand.co.kr/jd/detail/228305"
+    },
+    {
+      "company": "KG케미칼",
+      "tag": "중견기업 · 화학 4조3교대",
+      "title": "현장 계약직(비료) 채용",
+      "location": "울산 울주군 온산읍 당월로 322",
+      "form": "계약직 → 정규직 전환 · 4조 3교대",
+      "pay": "월 240만~280만원 (면접 후 결정)",
+      "due": "2026-12-02",
+      "dueLabel": "12/02(수) 23:59 마감",
+      "match": "울산 온산공단 화학 현장직, 경력무관 — 4조3교대, 계약 후 정규직 전환",
+      "url": "https://www.dmand.co.kr/jd/detail/227455"
+    },
+    {
+      "company": "심텍",
+      "tag": "중견기업 · PCB 3조2교대",
+      "title": "PCB 제조 Operator 통합채용",
+      "location": "충북 청주시 (본사 또는 오창공장)",
+      "form": "정규직 · 3조 2교대 · 채용 시 조기마감 병행",
+      "pay": "면접 후 결정",
+      "due": "2026-12-02",
+      "dueLabel": "12/02(수) 23:59 마감 · 채용 시 조기마감",
+      "match": "중견 PCB 제조 오퍼레이터, 신입 — 3조2교대, 청주 본사·오창 중 배치",
+      "url": "https://www.dmand.co.kr/jd/detail/227457"
+    },
+    {
+      "company": "SFA반도체",
+      "tag": "중견기업 · 반도체 후공정",
+      "tagGold": true,
+      "title": "반도체 후공정 제조 생산직 (OP/QC)",
+      "location": "충남 천안시 서북구 백석공단7로 16",
+      "form": "정규직 · 3조 2교대",
+      "pay": "연봉 4,300만원 이상",
       "due": "2026-12-03",
-      "dueLabel": "12/03(목) 마감 · 지원자 303명",
-      "match": "중견 반도체 후공정, 고졸 이상 신입 — 교대·조립 경험과 보유 자격이 그대로 쓰이는 오퍼레이터",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418635"
+      "dueLabel": "12/03(목) 18:00 마감",
+      "match": "중견 반도체 후공정 OP·QC, 고졸·초대졸 경력무관 — 연봉 4,300만원, 3조2교대",
+      "url": "https://www.dmand.co.kr/jd/detail/228642"
     },
     {
-      "company": "㈜대상마리비온",
-      "tag": "대상그룹 계열 · 4조3교대",
-      "tagGold": true,
-      "title": "[대상그룹] 대상마리비온(주) 배양설비 운영 및 관리 인력 채용",
-      "location": "서울 강서구 마곡중앙로 178 (마곡동) 대상 InnoPark",
-      "form": "계약직 (정규직 전환 가능) · 4조3교대",
-      "pay": "회사 내규",
-      "due": "2026-12-06",
-      "dueLabel": "12/06(일) 마감 · 즉시지원",
-      "match": "대상그룹 바이오 배양설비 운영, 고졸 이상 경력무관 — 4조3교대 설비 운영 자리, 마곡 입지",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50457759"
-    },
-    {
-      "company": "광동제약㈜",
-      "tag": "중견기업 · 코스피",
-      "tagGold": true,
-      "title": "생산(식품·한방) 및 공무(의약기술) 생산직 신입·경력",
-      "location": "경기 평택시 산단로 114 (모곡동)",
-      "form": "정규직 · 직무별 상이 (충진·포장 설비, 설비 유지보수)",
-      "pay": "회사 내규에 따름",
-      "due": "2026-12-07",
-      "dueLabel": "12/07(월) 마감 (홈페이지 지원)",
-      "match": "중견 제약 생산·설비, 기술/특성화고·초대졸 이상 — 기계정비·전기 자격 우대, 설비 손이 맞는 자리",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440151"
-    },
-    {
-      "company": "㈜코미코",
-      "tag": "중견기업 · 코스닥",
-      "tagGold": true,
-      "title": "2026년 하반기 생산직군 수시채용 (세정·코팅 / QC / 물류)",
-      "location": "경기 안성시 공단2로 23 (코미코 F동)",
-      "form": "정규직 · 근무조에 따라 상이 (2·3교대 가능자 우대)",
-      "pay": "연봉 3,600~4,000만원 (신입 기준 · OT 포함 시)",
-      "due": "2026-12-08",
-      "dueLabel": "12/08(화) 마감 · 즉시지원",
-      "match": "중견 반도체장비 세정·코팅 생산직, 고졸 이상 신입 — 교대 가능자·자격 보유자 우대",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50423754"
-    },
-    {
-      "company": "㈜엄지식품",
-      "tag": "중견기업 · 식품",
-      "tagGold": true,
-      "title": "(주)엄지식품 김제공장 생산팀 OP(오퍼레이터·생산기술직) 모집",
-      "location": "전북 김제시 (김제공장 외 4개 사업장)",
-      "form": "정규직(수습 3개월) · 생산기술직",
-      "pay": "회사 내규",
-      "due": "2026-12-09",
-      "dueLabel": "12/09(수) 마감 · 즉시지원",
-      "match": "중견 식품 생산 OP, 경력무관 — 설비 다루는 생산기술직, 수습 3개월 뒤 정규직",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50453246"
-    },
-    {
-      "company": "미쓰비시케미칼어드밴스드머티리얼즈코리아㈜",
-      "tag": "외국계 · 4조3교대",
-      "title": "생산팀(압출) 직원 채용",
-      "location": "충남 천안시 서북구 성거읍 문성2길 33",
-      "form": "정규직(수습 3개월, 급여 100%) · 4조3교대 06-14 / 14-22 / 22-06",
-      "pay": "회사 내규 (면접 후 결정)",
-      "due": "2026-12-10",
-      "dueLabel": "12/10(목) 채용 시 마감",
-      "match": "외국계 플라스틱 압출 생산, 학력·경력무관 — 지게차 면허·교대 경험 우대, 기숙사·주거지원",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50363295"
-    },
-    {
-      "company": "㈜유석철강",
-      "tag": "중견기업 · 철강",
-      "title": "철강재 가공 · 생산 오퍼레이터(생산관리) 채용",
-      "location": "충북 청주시 청원구 오창읍 두릉유리로 1336",
-      "form": "정규직 · 08:00~17:00 (주·야간 교대 가능자)",
-      "pay": "회사 내규",
-      "due": "2026-12-13",
-      "dueLabel": "12/13(일) 채용 시 마감",
-      "match": "중견 철강 가공, 학력·경력무관 정규직 — 생산관리 1명 채용, 지원자 7명",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50363095"
-    },
-    {
-      "company": "에스케이스페셜티㈜",
-      "tag": "중견기업 · SK · 계약직",
-      "tagGold": true,
-      "title": "[SK스페셜티] 생산 오퍼레이션 계약직 채용",
-      "location": "경북 영주시 가흥공단로 59-33 (상줄동)",
-      "form": "계약직 12개월 · 주5일 주간 09:00~18:00",
-      "pay": "회사 내규 (면접 후 결정)",
-      "due": "2026-12-13",
-      "dueLabel": "12/13(일) 마감 · 즉시지원",
-      "match": "SK 반도체 소재 생산 오퍼레이션, 경력무관 — 교대 아닌 주간 근무, 계약 12개월 뒤 정규직 기회",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50455763"
-    },
-    {
-      "company": "㈜디엔에프",
-      "tag": "코스닥 상장 · 반도체소재",
-      "tagGold": true,
-      "title": "(주)디엔에프 화학제품 생산 업무 담당자 모집",
-      "location": "대전 대덕구",
-      "form": "정규직(수습 3개월)",
-      "pay": "회사 내규",
-      "due": "2026-12-14",
-      "dueLabel": "12/14(월) 채용 시 마감 · 즉시지원",
-      "match": "코스닥 반도체 소재 화학제품 생산, 경력무관 정규직 — 공정·설비 다루는 생산직",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458442"
-    },
-    {
-      "company": "㈜체리부로",
-      "tag": "코스닥 상장 · 생산 OP",
-      "tagGold": true,
-      "title": "[코스닥 상장] (주)체리부로 생산 OP 경력무관 채용",
-      "location": "충북 진천군 이월면 생거진천로 1770 (중산리)",
-      "form": "정규직 · 주6일(월~토) 08:00~17:00",
-      "pay": "회사 내규 (면접 후 결정)",
-      "due": "2026-12-30",
-      "dueLabel": "12/30(수) 마감 · 즉시지원",
-      "match": "코스닥 상장 식품 생산 OP 2명, 학력·경력무관 — 주6일 주간 근무, 초보 지원 가능",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50452313"
-    },
-    {
-      "company": "생고뱅이소바코리아㈜",
-      "tag": "외국계 · 4조2교대",
-      "tagGold": true,
-      "title": "[당진] 생산팀 생산라인 오퍼레이터 채용 (4조 2교대)",
-      "location": "충남 당진시 (당진공장)",
-      "form": "정규직(수습 3개월) · 4조2교대",
-      "pay": "연봉 3,700~4,000만원 (잡코리아 표기)",
-      "due": "2026-12-30",
-      "dueLabel": "12/30(수) 마감 · 즉시지원",
-      "match": "외국계(생고뱅) 단열재 생산라인, 경력무관 — 생산·검사·생산관리 4조2교대, 연봉 3,700만원 이상",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50451963"
-    },
-    {
-      "company": "화승케미칼 아산공장",
-      "tag": "중견기업 · 설비보전",
-      "tagGold": true,
-      "title": "생산부문 정규직 채용 [설비 보전]",
-      "location": "충남 아산시 (아산공장)",
-      "form": "정규직(수습 3개월)",
-      "pay": "회사 내규",
-      "due": "2026-12-31",
-      "dueLabel": "12/31(목) 마감 · 즉시지원",
-      "match": "중견 화학 설비 보전, 경력무관 정규직 — 기계정비·전기 손이 맞는 자리",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50457112"
-    },
-    {
-      "company": "㈜지엠테스트",
+      "company": "ASE KOREA",
       "tag": "중견기업 · 반도체",
-      "title": "반도체 테스트 생산 오퍼레이터 [3조2교대 · 4근2휴]",
-      "location": "충남 천안시 서북구 성거읍 성거산단1로 48",
-      "form": "계약직 3개월 → 정규직 전환 가능 · 3조2교대 06:00~18:00 / 18:00~06:00",
-      "pay": "회사 내규",
-      "due": "2027-01-09",
-      "dueLabel": "2027.01.09(토) 채용 시 마감",
-      "match": "중견 반도체 후공정 오퍼레이터, 학력·경력무관 — 2교대 가능자·장기근무 지원자 우대",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50336410"
+      "title": "반도체 생산직 오퍼레이터 · 시설부 배관실",
+      "location": "경기 파주시 산업단지길 76",
+      "form": "정규직 · 오퍼레이터 / 시설부(배관실) 동시 채용",
+      "pay": "오퍼레이터 연봉 3,800만원 이상 (야간수당 별도)",
+      "due": "2026-12-03",
+      "dueLabel": "12/03(목) 23:59 마감",
+      "match": "외국계 반도체 후공정 생산직, 신입/경력 — 연봉 3,800만원 이상, 배관·시설 담당도 함께 뽑아요",
+      "url": "https://www.dmand.co.kr/jd/detail/228429"
     },
     {
-      "company": "동진쎄미켐",
-      "tag": "중견기업 · 코스닥",
-      "title": "생산직 인재 POOL — 유틸리티 설비/전기 시설물 유지 관리·보수",
-      "location": "경기 화성시 양감면 작은돌래길 35 (발안공장)",
-      "form": "정규직(수습 3개월) · 팀별 상이 (교대 가능 여부 확인)",
-      "pay": "연봉 4,100만원 이상 (제수당 포함 · 시간외 별도)",
+      "company": "한국다우케미칼실리콘",
+      "tag": "중견기업 · 화학 4조3교대",
+      "title": "생산직 작업자 (교대근무자)",
+      "location": "충북 진천군 광혜원면 광혜원산단길 24 (진천공장)",
+      "form": "정규직 · 4조 3교대",
+      "pay": "연봉 3,167만원 이상 (면접 후 결정)",
+      "due": "2026-12-03",
+      "dueLabel": "12/03(목) 23:59 마감",
+      "match": "글로벌 화학 진천공장 생산 작업자, 경력무관 — 4조3교대 정규직",
+      "url": "https://www.dmand.co.kr/jd/detail/228263"
+    },
+    {
+      "company": "KG케미칼",
+      "tag": "중견기업 · 전기보전",
+      "title": "계전팀 채용",
+      "location": "울산 울주군 온산읍 당월로 322",
+      "form": "계약직 → 정규직 전환 · 계전(전기보전)",
+      "pay": "면접 후 결정",
+      "due": "2026-12-03",
+      "dueLabel": "12/03(목) 23:59 마감",
+      "match": "울산 온산공단 계전팀, 경력무관 — 전기·계전 자격이 있으면 바로 지원할 수 있는 공무 자리",
+      "url": "https://www.dmand.co.kr/jd/detail/227509"
+    },
+    {
+      "company": "CJ푸드빌",
+      "tag": "대기업 · 식품 4조3교대",
+      "title": "음성공장 공무환경팀 설비보전 신입/경력",
+      "location": "충북 음성군",
+      "form": "계약형태 원본 공고 참조(인턴십 언급) · 4조 3교대",
+      "pay": "처우 협의",
+      "due": "2026-12-03",
+      "dueLabel": "12/03(목) 23:59 마감",
+      "match": "CJ 식품공장 생산·유틸리티 설비 보전, 신입/경력 — 전기·공조냉동·에너지관리 자격 우대",
+      "url": "https://www.dmand.co.kr/jd/detail/228320"
+    },
+    {
+      "company": "해태제과식품",
+      "tag": "중견기업 · 식품 설비",
+      "title": "청주공장 설비팀 전기실 정규직",
+      "location": "충북 청주시 흥덕구 공단로 48",
+      "form": "정규직 · 전력설비(전기실) 근무",
+      "pay": "연봉 3,600만원 (주 40시간)",
+      "due": "2026-12-03",
+      "dueLabel": "12/03(목) 23:59 마감",
+      "match": "중견 식품공장 전기실 정규직, 경력무관 — 연봉 3,600만원, 전력설비 점검·유지보수",
+      "url": "https://www.dmand.co.kr/jd/detail/227492"
+    },
+    {
+      "company": "농심",
+      "tag": "중견기업 · 식품 2조2교대",
+      "tagGold": true,
+      "title": "부산공장 라면·과자 생산직 (2교대)",
+      "location": "부산 사상구 사상로455번길 46 (모라동)",
+      "form": "정규직 · 2조 2교대",
+      "pay": "연봉 3,800만원 이상 + 상여 100% 별도 (수습 후 일급 92,690원, 월 320만~350만원 수준)",
+      "due": "2026-12-04",
+      "dueLabel": "12/04(금) 22:00 마감",
+      "match": "부산 사상 농심 생산직, 학력·경력무관 — 연봉 3,800만원+상여 100%, 2교대",
+      "url": "https://www.dmand.co.kr/jd/detail/227799"
+    },
+    {
+      "company": "한국다우케미칼실리콘",
+      "tag": "중견기업 · 기계보전",
+      "title": "기계설비 유지·보수 사원",
+      "location": "충북 진천군 광혜원면 광혜원산단길 24 (진천공장)",
+      "form": "정규직 · 기계설비 보전",
+      "pay": "연봉 3,167만~4,326만원",
+      "due": "2026-12-04",
+      "dueLabel": "12/04(금) 23:59 마감",
+      "match": "화학공장 기계설비 유지보수, 신입/경력(1년 이상) — 연봉 최대 4,326만원",
+      "url": "https://www.dmand.co.kr/jd/detail/228419"
+    },
+    {
+      "company": "리뉴어스",
+      "tag": "대기업 · 창원 전기설비",
+      "tagGold": true,
+      "title": "창원 재활용단지 전기 설비 유지보수",
+      "location": "경남 창원시 성산구 창곡로108번길 8",
+      "form": "정규직(수습 3개월) · 주5일 08:30~18:00",
+      "pay": "연봉 4,020만원 / 월 335만원 이상 (협의)",
+      "due": "2026-12-09",
+      "dueLabel": "12/09(수) 18:00 마감",
+      "match": "창원 시내 전기설비 유지보수, 경력무관 — 연봉 4,020만원, 주간 주5일, 전기 자격 우대",
+      "url": "https://www.dmand.co.kr/jd/detail/228584"
+    },
+    {
+      "company": "모트라스",
+      "tag": "대기업 · 자동차부품",
+      "title": "울산1공장 자동차부품 조립·지원·서열",
+      "location": "울산 북구 염포로 706",
+      "form": "계약직 · 조립 (신입)",
+      "pay": "기본급 면접 후 결정 + 상여·성과급·야근/특수당",
+      "due": "2026-12-24",
+      "dueLabel": "12/24(목) 23:00 마감",
+      "match": "울산 자동차부품 조립·서열 계약직, 신입 — 조립 라인 경험을 이어가기 좋은 자리",
+      "url": "https://www.dmand.co.kr/jd/detail/228648"
+    },
+    {
+      "company": "디엔오토모티브",
+      "tag": "중견기업 · 자동차부품 2교대",
+      "title": "양산 자동차부품 공무파트/전기 (정규직)",
+      "location": "경남 양산시 산막공단북11길 103",
+      "form": "정규직 · 2교대 · 통근버스(양산/부산)",
+      "pay": "면접 후 결정",
+      "due": "2026-12-31",
+      "dueLabel": "12/31(목) 23:59 마감",
+      "match": "양산 자동차부품 공무·전기 정규직, 경력무관 — 통근버스 운행, 경남·부산에서 출퇴근 가능",
+      "url": "https://www.dmand.co.kr/jd/detail/228681"
+    },
+    {
+      "company": "삼양식품",
+      "tag": "중견기업 · 식품 공무",
+      "title": "밀양공장 공무(보전)인원 — 생산설비·보일러",
+      "location": "경남 밀양시 부북면 나노국가산단1로 88",
+      "form": "계약직 12개월(6+6, 상용직 전환 검토) · 2조 2교대",
+      "pay": "월평균 440만원 (세전, 초과수당 포함)",
       "due": null,
-      "dueLabel": "상시채용 (2026.11.05 시작)",
-      "match": "중견 화학·반도체 소재, 고졸 이상 경력무관 — 설비·전기 유지보수 포지션, 연봉 4,100만원 이상",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50312388"
+      "dueLabel": "채용 시 마감 (상시접수)",
+      "match": "밀양 식품공장 설비 보전·산업용보일러, 경력무관 — 월평균 440만원, 계약 후 상용직 검토",
+      "url": "https://www.dmand.co.kr/jd/detail/228482"
     }
   ]
 }
@@ -1237,7 +1283,7 @@ h1{
   /* ---------- checklist ---------- */
   var KEY = "huchu_todo_v1";
   var SEEDS = [
-    { id: "a1", text: "이번 주 마감 공고 서둘러 지원하기", note: "에이에스이코리아 12/3 · 광동제약 12/7 마감", done: false },
+    { id: "a1", text: "이번 주 마감 공고 서둘러 지원하기", note: "효성중공업·삼아알미늄 오늘 마감 · SFA반도체 12/3 18:00", done: false },
     { id: "a2", text: "로또 6게임 구매하기", note: "12/3(목) 12:30 알림 예약됨", done: false },
     { id: "a3", text: "아침 브리핑 확인하기", note: "매일 05:30 날씨·미세먼지·채널 지표", done: false }
   ];
